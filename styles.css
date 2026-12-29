@@ -8,3 +8,15 @@
     border-radius: 8px;
     padding: 3px;
 }
+.brand-mark {
+    width: 65px !important;
+    height: 65px !important;
+    max-width: 65px !important;
+    max-height: 65px !important;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 0;
+    background: transparent !important;
+    padding: 0 !important;
+    border: none !important;
+}
