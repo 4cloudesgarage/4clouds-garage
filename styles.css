@@ -11,3 +11,13 @@
     padding: 0;
     border: none;
 }
+footer .brand-mark {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 0;
+    background: transparent;
+    padding: 0;
+    border: none;
+}
